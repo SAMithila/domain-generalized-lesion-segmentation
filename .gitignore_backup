@@ -1,0 +1,44 @@
+# Data and weights
+/data/
+/weights/
+/checkpoints/
+/work_dir/
+/assets/
+/ground_truth/
+/images/
+/val_predictions/
+/train_predictions/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Model files
+*.pth
+*.pt
+*.bin
+
+# Logs
+*.log
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
