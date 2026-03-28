@@ -1,0 +1,183 @@
+K-shot Scaling Results (ISIC->PH2, lambda=0.01)
+================================================
+Thu Mar 26 02:46:42 AM AEDT 2026
+
+K=1 seed=42
+  Model: /home/samia/MedSAM/weights/kshot/k1_seed42/unet_medsam_lambda0.01_seed42_best.pth
+  --- ISIC Test (in-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/isic2018/sub_test/images
+ISIC Test (1000 samples)
+Lesion IoU: 0.4999
+mIoU:       0.6215
+Dice:       0.6227
+  --- PH2 Test (cross-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 95 valid image-mask pairs in /home/samia/MedSAM/data/ph2/sub_test/images
+PH2 Test (95 samples)
+Lesion IoU: 0.5789
+mIoU:       0.6664
+Dice:       0.7207
+------
+
+K=1 seed=123
+  Model: /home/samia/MedSAM/weights/kshot/k1_seed123/unet_medsam_lambda0.01_seed123_best.pth
+  --- ISIC Test (in-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/isic2018/sub_test/images
+ISIC Test (1000 samples)
+Lesion IoU: 0.4517
+mIoU:       0.5716
+Dice:       0.5773
+  --- PH2 Test (cross-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 95 valid image-mask pairs in /home/samia/MedSAM/data/ph2/sub_test/images
+PH2 Test (95 samples)
+Lesion IoU: 0.5605
+mIoU:       0.6441
+Dice:       0.7050
+------
+
+K=1 seed=456
+  Model: /home/samia/MedSAM/weights/kshot/k1_seed456/unet_medsam_lambda0.01_seed456_best.pth
+  --- ISIC Test (in-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/isic2018/sub_test/images
+ISIC Test (1000 samples)
+Lesion IoU: 0.4091
+mIoU:       0.5336
+Dice:       0.5352
+  --- PH2 Test (cross-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 95 valid image-mask pairs in /home/samia/MedSAM/data/ph2/sub_test/images
+PH2 Test (95 samples)
+Lesion IoU: 0.5169
+mIoU:       0.6120
+Dice:       0.6631
+------
+
+K=5 seed=42
+  Model: /home/samia/MedSAM/weights/kshot/k5_seed42/unet_medsam_lambda0.01_seed42_best.pth
+  --- ISIC Test (in-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/isic2018/sub_test/images
+ISIC Test (1000 samples)
+Lesion IoU: 0.4498
+mIoU:       0.5567
+Dice:       0.5791
+  --- PH2 Test (cross-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 95 valid image-mask pairs in /home/samia/MedSAM/data/ph2/sub_test/images
+PH2 Test (95 samples)
+Lesion IoU: 0.5456
+mIoU:       0.6202
+Dice:       0.6809
+------
+
+K=5 seed=123
+  Model: /home/samia/MedSAM/weights/kshot/k5_seed123/unet_medsam_lambda0.01_seed123_best.pth
+  --- ISIC Test (in-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/isic2018/sub_test/images
+ISIC Test (1000 samples)
+Lesion IoU: 0.4725
+mIoU:       0.5826
+Dice:       0.5992
+  --- PH2 Test (cross-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 95 valid image-mask pairs in /home/samia/MedSAM/data/ph2/sub_test/images
+PH2 Test (95 samples)
+Lesion IoU: 0.5859
+mIoU:       0.6610
+Dice:       0.7208
+------
+
+K=5 seed=456
+  Model: /home/samia/MedSAM/weights/kshot/k5_seed456/unet_medsam_lambda0.01_seed456_best.pth
+  --- ISIC Test (in-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/isic2018/sub_test/images
+ISIC Test (1000 samples)
+Lesion IoU: 0.4696
+mIoU:       0.5825
+Dice:       0.5969
+  --- PH2 Test (cross-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 95 valid image-mask pairs in /home/samia/MedSAM/data/ph2/sub_test/images
+PH2 Test (95 samples)
+Lesion IoU: 0.5706
+mIoU:       0.6506
+Dice:       0.7087
+------
+
+K=10 seed=42
+  Model: /home/samia/MedSAM/weights/kshot/k10_seed42/unet_medsam_lambda0.01_seed42_best.pth
+  --- ISIC Test (in-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/isic2018/sub_test/images
+ISIC Test (1000 samples)
+Lesion IoU: 0.5757
+mIoU:       0.6653
+Dice:       0.6885
+  --- PH2 Test (cross-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 95 valid image-mask pairs in /home/samia/MedSAM/data/ph2/sub_test/images
+PH2 Test (95 samples)
+Lesion IoU: 0.6857
+mIoU:       0.7407
+Dice:       0.7930
+------
+
+K=10 seed=123
+  Model: /home/samia/MedSAM/weights/kshot/k10_seed123/unet_medsam_lambda0.01_seed123_best.pth
+  --- ISIC Test (in-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/isic2018/sub_test/images
+ISIC Test (1000 samples)
+Lesion IoU: 0.5300
+mIoU:       0.6007
+Dice:       0.6492
+  --- PH2 Test (cross-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 95 valid image-mask pairs in /home/samia/MedSAM/data/ph2/sub_test/images
+PH2 Test (95 samples)
+Lesion IoU: 0.7089
+mIoU:       0.7547
+Dice:       0.8078
+------
+
+K=10 seed=456
+  Model: /home/samia/MedSAM/weights/kshot/k10_seed456/unet_medsam_lambda0.01_seed456_best.pth
+  --- ISIC Test (in-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/isic2018/sub_test/images
+ISIC Test (1000 samples)
+Lesion IoU: 0.5240
+mIoU:       0.6223
+Dice:       0.6443
+  --- PH2 Test (cross-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 95 valid image-mask pairs in /home/samia/MedSAM/data/ph2/sub_test/images
+PH2 Test (95 samples)
+Lesion IoU: 0.6411
+mIoU:       0.7094
+Dice:       0.7589
+------
+
+K=20 seed=42
+  Model: /home/samia/MedSAM/weights/kshot/k20_seed42/unet_medsam_lambda0.01_seed42_best.pth
+  --- ISIC Test (in-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/isic2018/sub_test/images
+ISIC Test (1000 samples)
+Lesion IoU: 0.6165
+mIoU:       0.6555
+Dice:       0.7170
+  --- PH2 Test (cross-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 95 valid image-mask pairs in /home/samia/MedSAM/data/ph2/sub_test/images
+PH2 Test (95 samples)
+Lesion IoU: 0.5985
+mIoU:       0.6306
+Dice:       0.7030
+------

@@ -1,0 +1,17 @@
+=== Complete Cross-Dataset Results (UNet + MedSAM, lambda=0.01) ===
+
+ISIC -> PH2:     mIoU: 0.7019, Dice: 0.7534
+ISIC -> HAM:     mIoU: 0.6835, Dice: 0.6977
+PH2  -> ISIC:    mIoU: 0.7336, Dice: 0.7530
+HAM  -> ISIC:    mIoU: 0.6235, Dice: 0.6392
+HAM  -> PH2:     mIoU: 0.6827, Dice: 0.7313
+
+=== HAM -> ISIC per seed ===
+Seed 42:  Lesion IoU: 0.5565, mIoU: 0.6511, Dice: 0.6759
+Seed 123: Lesion IoU: 0.5341, mIoU: 0.6294, Dice: 0.6539
+Seed 456: Lesion IoU: 0.4589, mIoU: 0.5899, Dice: 0.5877
+
+=== HAM -> PH2 per seed ===
+Seed 42:  Lesion IoU: 0.5737, mIoU: 0.6469, Dice: 0.6995
+Seed 123: Lesion IoU: 0.6182, mIoU: 0.6853, Dice: 0.7353
+Seed 456: Lesion IoU: 0.6426, mIoU: 0.7160, Dice: 0.7592
