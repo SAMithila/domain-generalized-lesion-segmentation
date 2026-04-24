@@ -303,9 +303,9 @@ PYTHONPATH=/home/samia/MedSAM \
 @article{afrin2025spfmr,
   title={Foundation-Model Regularization for Low-Shot Domain Generalization in Lesion Segmentation},
   author={Afrin, Samia and Chen, Zhe},
-  journal={Array},
-  year={2025},
-  publisher={Elsevier}
+  journal={...},
+  year={.....},
+  publisher={......}
 }
 ```
 
