@@ -52,34 +52,34 @@ At inference: Input Image --> UNet Student --> Final Prediction (MedSAM not need
 
 ```
 MedSAM/ 
-├── train_unet_with_medsam.py # Main SP-FMR training script 
-├── evaluate_unet_medsam_pipeline.py # Main evaluation script 
-├── eval_with_postprocess.py # Cross-domain eval with post-processing 
-├── eval_ablation_postprocess.py # Lambda ablation with post-processing 
-├── eval_ablation_val.py # Lambda ablation on validation set 
-├── eval_kshot_postprocess.py # K-shot scaling with post-processing 
-├── generate_lambda_figure.py # Lambda ablation line chart 
-├── postprocess.py # Post-processing utilities 
-├── summarize_kshot.py # K-shot results parser 
-├── unet_model.py # UNet architecture definition 
-├── data_loader_single.py # Dataset loader 
-├── utils.py # Utility functions
-├── MedSAM_Inference.py # MedSAM inference utility 
+├── train_unet_with_medsam.py             # Main SP-FMR training script 
+├── evaluate_unet_medsam_pipeline.py      # Main evaluation script 
+├── eval_with_postprocess.py              # Cross-domain eval with post-processing 
+├── eval_ablation_postprocess.py          # Lambda ablation with post-processing 
+├── eval_ablation_val.py                  # Lambda ablation on validation set 
+├── eval_kshot_postprocess.py             # K-shot scaling with post-processing 
+├── generate_lambda_figure.py             # Lambda ablation line chart 
+├── postprocess.py                        # Post-processing utilities 
+├── summarize_kshot.py                    # K-shot results parser 
+├── unet_model.py                         # UNet architecture definition 
+├── data_loader_single.py                 # Dataset loader 
+├── utils.py                              # Utility functions
+├── MedSAM_Inference.py                   # MedSAM inference utility 
 ├── scripts/
-│ ├── run_kshot.sh # K-shot experiment runner 
+│ ├── run_kshot.sh                        # K-shot experiment runner 
 │ ├── training/ 
-│ │ └── train_unet_baseline.py # Baseline UNet (no regularization)
+│ │ └── train_unet_baseline.py            # Baseline UNet (no regularization)
 │ ├── evaluation/ 
-│ │ └── eval_kshot.py # K-shot evaluation 
+│ │ └── eval_kshot.py                     # K-shot evaluation 
 │ └── visualization/ 
-│   ├── generate_qualitative.py # Qualitative figure generation 
-│   └── select_best_samples.py # Best sample selection utility 
+│   ├── generate_qualitative.py           # Qualitative figure generation 
+│   └── select_best_samples.py            # Best sample selection utility 
 ├── results/
-│ ├── postprocess_results.txt # Cross-domain with post-processing 
-│ ├── kshot_postprocess_results.txt # K-shot with post-processing 
-│ ├── ablation_val_results.txt # Lambda ablation (validation set) 
-│ ├── ablation_postprocess_results.txt # Lambda ablation (test set) 
-│ ├── fig_lambda_ablation_postproc.pdf # Lambda ablation figure 
+│ ├── postprocess_results.txt             # Cross-domain with post-processing 
+│ ├── kshot_postprocess_results.txt       # K-shot with post-processing 
+│ ├── ablation_val_results.txt            # Lambda ablation (validation set) 
+│ ├── ablation_postprocess_results.txt    # Lambda ablation (test set) 
+│ ├── fig_lambda_ablation_postproc.pdf    # Lambda ablation figure 
 │ └── qualitative/                        # Qualitative comparison figures 
 └── work_dir/MedSAM/ 
 └── medsam_vit_b.pth                      # MedSAM checkpoint (download separately)
