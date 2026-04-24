@@ -49,6 +49,8 @@ At inference: Input Image --> UNet Student --> Final Prediction (MedSAM not need
 ---
 
 ## Repository Structure
+
+```
 MedSAM/ 
 ├── train_unet_with_medsam.py # Main SP-FMR training script 
 ├── evaluate_unet_medsam_pipeline.py # Main evaluation script 
@@ -81,7 +83,7 @@ MedSAM/
 │ └── qualitative/ # Qualitative comparison figures 
 └── work_dir/MedSAM/ 
 └── medsam_vit_b.pth # MedSAM checkpoint (download separately)
-
+```
 ---
 
 ## Environment Setup
@@ -112,6 +114,8 @@ pip install git+https://github.com/facebookresearch/segment-anything.git
 | HAM10000 | 10    | -   | 1000 | https://www.kaggle.com/datasets/kmader/skin-lesion-analysis-toward-melanoma-detection |
 
 ### Expected Directory Structure
+
+```
 data/ 
 ├── isic2018/ 
 │ ├── sub_train/
@@ -140,7 +144,7 @@ data/
 └── sub_test/ 
 ├── images/ # 1000 test images 
 └── masks/
-
+```
 
 ---
 
