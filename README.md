@@ -66,23 +66,23 @@ MedSAM/
 ├── utils.py # Utility functions
 ├── MedSAM_Inference.py # MedSAM inference utility 
 ├── scripts/
- │├── run_kshot.sh # K-shot experiment runner 
- │ ├── training/ 
- │ │ └── train_unet_baseline.py # Baseline UNet (no regularization)
- │ ├── evaluation/ 
+│ ├── run_kshot.sh # K-shot experiment runner 
+│ ├── training/ 
+│ │ └── train_unet_baseline.py # Baseline UNet (no regularization)
+│ ├── evaluation/ 
 │ │ └── eval_kshot.py # K-shot evaluation 
 │ └── visualization/ 
-│ ├── generate_qualitative.py # Qualitative figure generation 
-│ └── select_best_samples.py # Best sample selection utility 
+│   ├── generate_qualitative.py # Qualitative figure generation 
+│   └── select_best_samples.py # Best sample selection utility 
 ├── results/
 │ ├── postprocess_results.txt # Cross-domain with post-processing 
 │ ├── kshot_postprocess_results.txt # K-shot with post-processing 
 │ ├── ablation_val_results.txt # Lambda ablation (validation set) 
 │ ├── ablation_postprocess_results.txt # Lambda ablation (test set) 
 │ ├── fig_lambda_ablation_postproc.pdf # Lambda ablation figure 
-│ └── qualitative/ # Qualitative comparison figures 
+│ └── qualitative/                        # Qualitative comparison figures 
 └── work_dir/MedSAM/ 
-└── medsam_vit_b.pth # MedSAM checkpoint (download separately)
+└── medsam_vit_b.pth                      # MedSAM checkpoint (download separately)
 ```
 ---
 
@@ -121,12 +121,12 @@ data/
 │ ├── sub_train/
 │ │ ├── images/ # 10 training images (.jpg) 
 │ │ └── masks/ # masks named gt_ISIC_*.png 
-│├── sub_val/ 
+│ ├── sub_val/ 
 │ │ ├── images/ # 100 validation images 
 │ │ └── masks/ 
 │ └── sub_test/ 
-│ ├── images/ # 1000 test images 
-│ └── masks/ 
+│   ├── images/ # 1000 test images 
+│   └── masks/ 
 ├── ph2/ 
 │ ├── sub_train/ 
 │ │ ├── images/ # 10 training images (.bmp) 
@@ -135,15 +135,15 @@ data/
 │ │ ├── images/ # 95 validation images 
 │ │ └── masks/ 
 │ └── sub_test/ 
-│ ├── images/ # 95 test images 
-│ └── masks/ 
+│   ├── images/ # 95 test images 
+│   └── masks/ 
 └── ham10000/ 
-├── sub_train/
- │ ├── images/ # 10 training images 
-│ └── masks/ 
-└── sub_test/ 
-├── images/ # 1000 test images 
-└── masks/
+  ├── sub_train/
+  │ ├── images/ # 10 training images 
+  │ └── masks/ 
+  └── sub_test/ 
+    ├── images/ # 1000 test images 
+    └── masks/
 ```
 
 ---
