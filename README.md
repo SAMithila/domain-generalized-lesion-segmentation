@@ -1,12 +1,18 @@
 # SP-FMR: Self-Prompted Foundation Model Regularization for Low-Shot Domain Generalization in Lesion Segmentation
 **Paper:** Foundation-Model Regularization for Low-Shot Domain Generalization in Lesion Segmentation
+
 **Authors:** Samia Afrin, Zhe (Jeff) Chen
+
 **Affiliation:** La Trobe University
+
 **Target Journal:** Array (Elsevier)
+
 ---
+
 ## Overview
 SP-FMR is a novel training paradigm for data-efficient cross-domain skin lesion segmentation. Rather than using MedSAM as a direct segmenter, we repurpose it as a **frozen training-time regularizer** that guides a lightweight UNet student toward domain-invariant representations using only **10 annotated images** per domain. At inference time, **only the UNet student is used** — no MedSAM required.
----
+
+
 ## Framework
 Input Image --> UNet Student --> Coarse Mask 
 | 
