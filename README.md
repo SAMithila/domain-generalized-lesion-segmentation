@@ -14,18 +14,19 @@ SP-FMR is a novel training paradigm for data-efficient cross-domain skin lesion 
 
 
 ## Framework
-Input Image --> UNet Student --> Coarse Mask 
-| 
-Bounding Box Prompt (automatic, no human interaction) 
-| 
-Frozen MedSAM Teacher --> Refined Mask 
-| 
-Consistency Loss (lambda) + Supervised Loss 
-| 
+```
+Input Image --> UNet Student --> Coarse Mask
+|
+Bounding Box Prompt (automatic, no human interaction)
+|
+Frozen MedSAM Teacher --> Refined Mask
+|
+Consistency Loss (lambda) + Supervised Loss
+|
 Updated UNet (only student parameters trained)
 
 At inference: Input Image --> UNet Student --> Final Prediction (MedSAM not needed at deployment)
-
+```
 ---
 
 ## Key Results (with post-processing, lambda=0.01, mean +/- std over 3 seeds)
