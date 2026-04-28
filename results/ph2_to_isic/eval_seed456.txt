@@ -1,0 +1,30 @@
+/home/samia/miniconda3/envs/dmtnet/lib/python3.8/site-packages/albumentations/__init__.py:13: UserWarning: A new version of Albumentations is available: 2.0.8 (you have 1.4.18). Upgrade using: pip install -U albumentations. To disable automatic update checks, set the environment variable NO_ALBUMENTATIONS_UPDATE to 1.
+  check_for_updates()
+Found 10 valid image-mask pairs in /home/samia/MedSAM/data/isic2018/sub_train/images
+Found 10 valid image-mask pairs in /home/samia/MedSAM/data/ph2/sub_train/images
+Found 100 valid image-mask pairs in /home/samia/MedSAM/data/isic2018/sub_val/images
+Found 95 valid image-mask pairs in /home/samia/MedSAM/data/ph2/sub_val/images
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/isic2018/sub_test/images
+Found 95 valid image-mask pairs in /home/samia/MedSAM/data/ph2/sub_test/images
+Using device: cuda
+Evaluating UNet -> MedSAM pipeline with UNet model weights/ph2_to_isic/unet_medsam_lambda0.01_seed456_best.pth...
+Traceback (most recent call last):
+  File "evaluate_unet_medsam_pipeline.py", line 197, in <module>
+    evaluate_pipeline(isic_val_loader, 'ISIC2018 Validation', max_samples=args.max_samples)
+  File "evaluate_unet_medsam_pipeline.py", line 156, in evaluate_pipeline
+    refined_mask = medsam_inference(medsam_model, image_embedding, box_1024, H_orig, W_orig, threshold=0.5)
+  File "/home/samia/miniconda3/envs/dmtnet/lib/python3.8/site-packages/torch/autograd/grad_mode.py", line 27, in decorate_context
+    return func(*args, **kwargs)
+  File "evaluate_unet_medsam_pipeline.py", line 65, in medsam_inference
+    sparse_embeddings, dense_embeddings = model.prompt_encoder(
+  File "/home/samia/miniconda3/envs/dmtnet/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1194, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/samia/MedSAM/segment_anything/modeling/prompt_encoder.py", line 170, in forward
+    box_embeddings = self._embed_boxes(boxes)
+  File "/home/samia/MedSAM/segment_anything/modeling/prompt_encoder.py", line 105, in _embed_boxes
+    corner_embedding = self.pe_layer.forward_with_coords(
+  File "/home/samia/MedSAM/segment_anything/modeling/prompt_encoder.py", line 226, in forward_with_coords
+    return self._pe_encoding(coords.to(torch.float))  # B x N x C
+  File "/home/samia/MedSAM/segment_anything/modeling/prompt_encoder.py", line 201, in _pe_encoding
+    coords = coords @ self.positional_encoding_gaussian_matrix
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu! (when checking argument for argument mat2 in method wrapper_mm)

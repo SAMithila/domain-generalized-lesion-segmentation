@@ -1,0 +1,22 @@
+
+# Training prediction images (not needed for repo)
+train_pred_epoch*.png
+val_pred_epoch*.png
+train_predictions/
+val_predictions/
+debug_predictions/
+
+# Large data files
+data/
+weights/
+work_dir/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# Checkpoints
+checkpoints/

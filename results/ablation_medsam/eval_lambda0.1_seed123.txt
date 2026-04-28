@@ -1,0 +1,12 @@
+Found 10 valid image-mask pairs in /home/samia/MedSAM/data/isic2018/sub_train/images
+Found 10 valid image-mask pairs in /home/samia/MedSAM/data/ph2/sub_train/images
+Found 100 valid image-mask pairs in /home/samia/MedSAM/data/isic2018/sub_val/images
+Found 95 valid image-mask pairs in /home/samia/MedSAM/data/ph2/sub_val/images
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/isic2018/sub_test/images
+Found 95 valid image-mask pairs in /home/samia/MedSAM/data/ph2/sub_test/images
+Using device: cuda
+Evaluating UNet -> MedSAM pipeline with UNet model weights/ablation_medsam/unet_medsam_lambda0.1_seed123_best.pth...
+ISIC2018 Validation (10 samples) - Avg Lesion IoU: 0.4269, Avg mIoU: 0.6006, Avg Lesion Dice: 0.5650
+PH2 Validation (10 samples) - Avg Lesion IoU: 0.5103, Avg mIoU: 0.6528, Avg Lesion Dice: 0.6711
+ISIC2018 Test (10 samples) - Avg Lesion IoU: 0.3612, Avg mIoU: 0.6268, Avg Lesion Dice: 0.5166
+PH2 Test (10 samples) - Avg Lesion IoU: 0.6024, Avg mIoU: 0.6767, Avg Lesion Dice: 0.7334

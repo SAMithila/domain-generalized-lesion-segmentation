@@ -181,3 +181,48 @@ Lesion IoU: 0.5985
 mIoU:       0.6306
 Dice:       0.7030
 ------
+
+K=20 seed=123
+  Model: /home/samia/MedSAM/weights/kshot/k20_seed123/unet_medsam_lambda0.01_seed123_best.pth
+  --- ISIC Test (in-domain) ---
+python: can't open file '/home/samia/MedSAM/eval_kshot.py': [Errno 2] No such file or directory
+K=20 seed=123
+  --- ISIC Test (in-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/isic2018/sub_test/images
+ISIC Test (1000 samples)
+Lesion IoU: 0.5583
+mIoU:       0.6066
+Dice:       0.6708
+  --- PH2 Test (cross-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 95 valid image-mask pairs in /home/samia/MedSAM/data/ph2/sub_test/images
+PH2 Test (95 samples)
+Lesion IoU: 0.5942
+mIoU:       0.6329
+Dice:       0.7058
+---
+K=20 seed=456
+  --- ISIC Test (in-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/isic2018/sub_test/images
+ISIC Test (1000 samples)
+Lesion IoU: 0.5981
+mIoU:       0.6190
+Dice:       0.7007
+  --- PH2 Test (cross-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 95 valid image-mask pairs in /home/samia/MedSAM/data/ph2/sub_test/images
+PH2 Test (95 samples)
+Lesion IoU: 0.5893
+mIoU:       0.5687
+Dice:       0.6961
+---
+  --- PH2 Test (cross-domain) ---
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+Found 95 valid image-mask pairs in /home/samia/MedSAM/data/ph2/sub_test/images
+PH2 Test (95 samples)
+Lesion IoU: 0.5985
+mIoU:       0.6306
+Dice:       0.7030
+---

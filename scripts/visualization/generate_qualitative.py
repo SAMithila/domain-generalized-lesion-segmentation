@@ -36,6 +36,23 @@ sam_transform = ResizeLongestSide(1024)
 print("All models loaded.")
 
 # ── Helpers ──────────────────────────────────────────────────────────────
+
+import cv2 as cv2_pp
+
+def keep_largest_component(mask):
+    if mask.sum() == 0:
+        return mask
+    num_labels, labels, stats, _ = cv2_pp.connectedComponentsWithStats(
+        mask.astype('uint8'), connectivity=8)
+    if num_labels <= 1:
+        return mask
+    largest = 1 + stats[1:, cv2_pp.CC_STAT_AREA].argmax()
+    return (labels == largest).astype('uint8')
+
+def apply_postprocess(prob, threshold=0.5):
+    mask = (prob > threshold).astype('uint8')
+    return keep_largest_component(mask)
+
 def preprocess_unet(img_bgr):
     img = cv2.cvtColor(img_bgr, cv2.COLOR_BGR2RGB)
     img = cv2.resize(img, (256,256)).astype(np.float32)/255.0
@@ -105,6 +122,15 @@ def run_medsam(img_bgr, gt_mask):
     # Resize back to 256x256 for display
     pred = cv2.resize(pred, (256, 256))
     return (pred > 0.5).astype(np.uint8)
+
+
+def run_spfmr(model, img_bgr):
+    x = preprocess_unet(img_bgr).to(DEVICE)
+    with torch.no_grad():
+        out = model(x)
+        pred = torch.sigmoid(out[0] if isinstance(out, tuple) else out)
+    raw = pred.squeeze().cpu().numpy()
+    return apply_postprocess(raw, threshold=0.5)
 
 def make_overlay(img_bgr, mask, color_rgb, alpha=0.45):
     img_rgb = cv2.cvtColor(
@@ -218,7 +244,7 @@ for row, fname in enumerate(selected):
 
     pred_medsam = run_medsam(img_bgr, gt_raw)
     pred_unet   = run_unet(unet,  img_bgr)
-    pred_spfmr  = run_unet(spfmr, img_bgr)
+    pred_spfmr  = run_spfmr(spfmr, img_bgr)
 
     panels = [
         img_rgb,

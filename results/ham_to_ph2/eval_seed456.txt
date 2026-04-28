@@ -1,0 +1,10 @@
+Found 10 valid image-mask pairs in /home/samia/MedSAM/data/isic2018/sub_train/images
+Found 10 valid image-mask pairs in /home/samia/MedSAM/data/ph2/sub_train/images
+Found 100 valid image-mask pairs in /home/samia/MedSAM/data/isic2018/sub_val/images
+Found 95 valid image-mask pairs in /home/samia/MedSAM/data/ph2/sub_val/images
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/isic2018/sub_test/images
+Found 95 valid image-mask pairs in /home/samia/MedSAM/data/ph2/sub_test/images
+ISIC Test (95 samples)
+Lesion IoU: 0.6426
+mIoU:       0.7160
+Dice:       0.7592

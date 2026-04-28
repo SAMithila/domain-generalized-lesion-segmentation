@@ -1,36 +1,22 @@
-# Data and weights (too large)
+# Training prediction images (not needed for repo)
+train_pred_epoch*.png
+val_pred_epoch*.png
+train_predictions/
+val_predictions/
+debug_predictions/
+
+# Large data files
 data/
 weights/
-checkpoints/
 work_dir/
-
-# Training visualizations
-train_pred_epoch*.png
-train_pred_epoch*.pdf
-val_pred_epoch*.png
-val_pred_epoch*.pdf
-
-# Assets outputs
-assets/isic_*/
-assets/medsam_*/
-assets/ph2_*/
-assets/pipeline_*/
-assets/seg_*.jpg
-assets/thresh_*.jpg
-assets/vis_*.jpg
-
-# VS Code
-.vscode/
 
 # Python cache
 __pycache__/
 *.pyc
-*.pyo
 
-# Debug folders
-thresh_debug/
-images/
-assets/unet_*/
-assets/seg_img_demo.png
-ground_truth/
+# Logs
+*.log
+
+# Checkpoints
+checkpoints/
 unet_trained_dice.pth

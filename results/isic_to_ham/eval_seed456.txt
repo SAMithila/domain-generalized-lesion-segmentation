@@ -1,0 +1,5 @@
+Found 1000 valid image-mask pairs in /home/samia/MedSAM/data/ham10000/sub_test/images
+ISIC Test (1000 samples)
+Lesion IoU: 0.5901
+mIoU:       0.7084
+Dice:       0.7002

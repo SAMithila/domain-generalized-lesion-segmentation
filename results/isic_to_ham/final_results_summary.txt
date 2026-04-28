@@ -1,0 +1,9 @@
+=== ISIC -> HAM10000 Results (UNet only, lambda=0.01) ===
+
+Seed 42:  Lesion IoU: 0.6001, mIoU: 0.6754, Dice: 0.7097
+Seed 123: Lesion IoU: 0.5692, mIoU: 0.6667, Dice: 0.6832
+Seed 456: Lesion IoU: 0.5901, mIoU: 0.7084, Dice: 0.7002
+Mean:     Lesion IoU: 0.5865, mIoU: 0.6835, Dice: 0.6977
+
+Training: 10 ISIC samples only
+Test: 1000 HAM10000 samples

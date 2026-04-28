@@ -1,0 +1,16 @@
+=== PH2 -> ISIC Results (UNet only, lambda=0.01) ===
+
+Seed 42:  Lesion IoU: 0.6918, mIoU: 0.7636, Dice: 0.7790
+Seed 123: Lesion IoU: 0.6263, mIoU: 0.7084, Dice: 0.7308
+Seed 456: Lesion IoU: 0.6627, mIoU: 0.7505, Dice: 0.7542
+
+Mean:     Lesion IoU: 0.6603, mIoU: 0.7408, Dice: 0.7547
+
+=== ISIC -> PH2 Results (UNet only, lambda=0.01) ===
+Mean:     mIoU: 0.5860, Dice: 0.7150
+
+=== DMTNet Fair Comparison (VOC pretrained, no fine-tuning) ===
+VOC -> ISIC 1-shot: mIoU 44.06, FB-IoU 61.47
+VOC -> ISIC 5-shot: mIoU 52.14, FB-IoU 68.25
+VOC -> PH2  1-shot: mIoU 57.11, FB-IoU 65.35
+VOC -> PH2  5-shot: mIoU 61.03, FB-IoU 69.16

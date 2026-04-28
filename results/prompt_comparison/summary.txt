@@ -1,0 +1,10 @@
+Prompt Type Comparison Results (λ=0.05, seed=42)
+
+| Prompt Type    | ISIC2018 Test IoU | PH2 Test IoU | ISIC2018 Dice | PH2 Dice |
+|----------------|-------------------|--------------|---------------|----------|
+| Bounding Box   | 0.4147            | 0.5727       | 0.5729        | 0.7012   |
+| Single Point   | 0.0302            | 0.0145       | 0.0564        | 0.0282   |
+| Multi-Point(3) | 0.1653            | 0.1324       | 0.2784        | 0.2290   |
+
+Conclusion: Bounding box prompts dramatically outperform point prompts.
+This justifies the use of bounding box prompts in the UNet -> MedSAM pipeline.
